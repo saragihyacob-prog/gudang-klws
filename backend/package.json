@@ -1,0 +1,16 @@
+{  
+  "name": "gudang-klws",  
+  "version": "1.0.0",  
+  "description": "Inventory Warehouse Application",  
+  "main": "index.js",  
+  "scripts": {  
+    "start": "node backend/index.js"  
+  },  
+  "dependencies": {  
+    "express": "^4.17.1"  
+  },  
+  "devDependencies": {},  
+  "keywords": [],  
+  "author": "",  
+  "license": "ISC"  
+}
